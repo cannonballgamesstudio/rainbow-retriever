@@ -1,5 +1,7 @@
 # rainbow-retriever
 
+![rainbow-retriever fuses six retrieval arms with weighted reciprocal rank fusion and beats srclight on MRR (0.443 vs 0.381 on SWE-bench Verified, 0.476 vs 0.333 held out) at 42 ms vs about 650 ms median latency](docs/rainbow-retriever-hero.png)
+
 Multi-signal code retrieval. Given a natural-language or identifier-bearing query
 and an indexed repository, it returns a ranked list of code locations (file, line,
 symbol, snippet).
