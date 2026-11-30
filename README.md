@@ -1,6 +1,6 @@
 # rainbow-retriever
 
-![rainbow-retriever: 16% better ranking (MRR 0.443 vs 0.381 baseline) and 14x faster queries (42 ms vs about 650 ms)](docs/rainbow-retriever-hero.png)
+![rainbow-retriever: six retrieval arms (lexical, trigram, dense, graph, priors, rerank) fused by weighted reciprocal rank into one ranked list](docs/rainbow-retriever-hero.png)
 
 Multi-signal code retrieval. Given a natural-language or identifier-bearing query
 and an indexed repository, it returns a ranked list of code locations (file, line,
